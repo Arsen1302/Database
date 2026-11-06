@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+.AppleDouble
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+*.tmp
