@@ -14,6 +14,8 @@ Run `AUTOPARTS_SHOP_DATABASE.sql` in an Oracle database or Oracle SQL Developer 
 
 The sample data uses Armenian names, addresses, and phone numbers. Prices are illustrative and are stored as numeric amounts in the shop's local currency.
 
+For the full schema description, relationships, constraints, and operating notes, see [TECHNICAL_DOCUMENTATION.md](./TECHNICAL_DOCUMENTATION.md).
+
 ## Included reports
 
 - Find parts compatible with a vehicle
